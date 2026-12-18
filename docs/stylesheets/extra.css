@@ -1,0 +1,43 @@
+:root {
+  --md-primary-fg-color: #ffffff;
+  --md-primary-bg-color: #3b3b3b;
+  --md-accent-fg-color: #d6283b;
+  --md-typeset-a-color: #c0212f;
+}
+.md-header { box-shadow: 0 1px 0 #e5e5e5; }
+.md-header__button.md-logo img { height: 2.2rem; width: auto; }
+.md-tabs { background: #fff; color: #3b3b3b; border-bottom: 1px solid #e5e5e5; }
+.md-tabs__link { color: #555; opacity: 1; }
+.md-tabs__item--active .md-tabs__link { color: #c0212f; font-weight: 700; }
+.md-footer, .md-footer-meta { background: #f6f6f6; color: #555; }
+.md-footer-meta a, .md-copyright, .md-footer__link, .md-footer__title { color: #555 !important; }
+.md-copyright { width: 100%; }
+.logos { display: flex; align-items: center; gap: 2rem; margin: 0 0 1.5rem; }
+.logos img { height: 3.2rem; width: auto; }
+.logos .sep { width: 1px; height: 2.6rem; background: #ccc; }
+.sg-footer-logo {
+  display: inline-block; vertical-align: middle; margin-right: .8rem;
+  width: 4rem; height: 1.8rem;
+  background: url(../assets/sevengates-logo.png) no-repeat center / contain;
+}
+
+.md-typeset a { color: #c0212f; }
+.md-typeset a:hover { color: #8f1520; }
+.md-typeset .md-button { color: #c0212f; border-color: #c0212f; }
+.md-header__button.md-logo { display: block; }
+
+/* aktif/hover bağlantılar (sol menü, sağ içindekiler) beyaza dönmesin */
+.md-nav__link--active, .md-nav__item--active > .md-nav__link,
+.md-nav--primary .md-nav__item--active > .md-nav__link { color: #c0212f !important; font-weight: 700; }
+.md-nav__link:hover, .md-nav__link:focus { color: #c0212f !important; }
+.md-nav--secondary .md-nav__link--active { color: #c0212f !important; }
+.md-footer-meta a:hover, .md-footer__link:hover { color: #c0212f !important; }
+.md-copyright__highlight, .md-copyright { color: #444 !important; font-size: .75rem; }
+.md-copyright a { color: #c0212f !important; }
+
+.md-copyright { text-align: center; }
+.md-footer-meta__inner { justify-content: center; flex-direction: column; align-items: center; }
+
+/* logo en solda */
+.md-header__inner { padding-left: 0; }
+.md-header__button.md-logo { order: -1; margin-left: .4rem; }

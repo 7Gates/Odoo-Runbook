@@ -1,0 +1,68 @@
+site_name: Odoo Kurulum ve Bakım Runbook'u
+site_description: "STK'lar için Odoo kurulum ve bakım rehberi (genel: Odoo 20, STGM: Odoo 19) — Seven Gates"
+site_author: Seven Gates
+site_url: https://7gates.github.io/Odoo-Runbook/
+repo_url: https://github.com/7Gates/Odoo-Runbook
+repo_name: 7Gates/Odoo-Runbook
+copyright: >-
+  <a class="sg-footer-logo" href="https://sevengates.co" aria-label="Seven Gates"></a>
+  tarafından hazırlanmıştır ·
+  Lisans: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr">CC BY-SA 4.0</a>
+use_directory_urls: false
+theme:
+  name: material
+  language: tr
+  logo: assets/stgm-logo.png
+  favicon: assets/favicon.png
+  font:
+    text: Nunito Sans
+    code: Roboto Mono
+  palette:
+    primary: custom
+    accent: custom
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - content.code.copy
+    - toc.follow
+extra_css: [stylesheets/extra.css]
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: false
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.snippets:
+      base_path: docs
+nav:
+  - Ana Sayfa: index.md
+  - Genel Kurulum (Odoo 20):
+      - Genel bakış: genel/index.md
+      - 1. Sunucu hazırlığı: genel/sunucu.md
+      - 2. Odoo kurulumu: genel/odoo.md
+      - 3. nginx ve TLS: genel/nginx.md
+      - 4. Cloudflare güvenliği: genel/cloudflare.md
+      - 5. Yedekleme: genel/yedekleme.md
+      - 6. Bakım ve güncelleme: genel/bakim.md
+      - 7. Sorun giderme: genel/sorun-giderme.md
+      - 8. Odoo dokümantasyonu: genel/dokumanlar.md
+  - STGM'ye Özel (Odoo 19):
+      - Genel bakış: stgm/index.md
+      - Ortam bilgileri: stgm/ortam.md
+      - Cloudflare: stgm/cloudflare.md
+      - nginx yapılandırması: stgm/nginx.md
+      - Özel modül: stgm/modul.md
+      - Bakım takvimi: stgm/bakim.md
